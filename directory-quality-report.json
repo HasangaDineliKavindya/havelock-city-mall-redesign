@@ -1,0 +1,22 @@
+{
+  "total_original_records_retained": 109,
+  "deduplicated_original_tenants": 106,
+  "new_verified_happenings_records": 3,
+  "final_tenant_and_activity_count": 109,
+  "shops_with_official_websites": 37,
+  "shops_with_facebook_pages": 6,
+  "shops_with_instagram_pages": 6,
+  "shops_awaiting_social_verification": 72,
+  "category_counts": {
+    "ACCESSORIES": 9,
+    "BOOKS, GIFTS & NOVELTIES": 8,
+    "CONVENIENCE & SERVICES": 2,
+    "ELECTRONICS & LIFESTYLE": 5,
+    "ENTERTAINMENT": 5,
+    "FASHION": 30,
+    "FOOD & BEVERAGES": 32,
+    "HAPPENINGS": 3,
+    "HEALTH, BEAUTY & WELLNESS": 14,
+    "HOMEWARE": 1
+  }
+}

@@ -1,0 +1,1748 @@
+{
+  "source": "Havelock City Mall official tenant directory",
+  "originalRecordCount": 109,
+  "deduplicatedCount": 106,
+  "tenants": [
+    {
+      "name": "Alluring Designer Jewellery",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/c28a3a53994f0e.png",
+      "locations": [
+        "L01-33"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Alluring Designer Jewellery at Havelock City Mall.",
+      "shopCode": "L01-33"
+    },
+    {
+      "name": "GIVA",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/52beedeb8e08f1.jpg",
+      "locations": [
+        "L01-B1"
+      ],
+      "website": "https://www.giva.co/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit GIVA at Havelock City Mall.",
+      "shopCode": "L01-B1"
+    },
+    {
+      "name": "House of Samsonite",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/c8455040f7ba44.png",
+      "locations": [
+        "L02-03"
+      ],
+      "website": "https://www.samsonite.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit House of Samsonite at Havelock City Mall.",
+      "shopCode": "L02-03"
+    },
+    {
+      "name": "Leather Collection",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/24ef72502ef36b.png",
+      "locations": [
+        "L01-19"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Leather Collection at Havelock City Mall.",
+      "shopCode": "L01-19"
+    },
+    {
+      "name": "Moonstone",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/e1e3224d642eab.jpg",
+      "locations": [
+        "L01-26, 27, 28"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Moonstone at Havelock City Mall.",
+      "shopCode": "L01-26, 27, 28"
+    },
+    {
+      "name": "Queen Kuweni",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/1cd01eb6ffa73c.jpg",
+      "locations": [
+        "L01-34"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Queen Kuweni at Havelock City Mall.",
+      "shopCode": "L01-34"
+    },
+    {
+      "name": "Swarovski",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/2bd18993300a04.png",
+      "locations": [
+        "L01-17/18"
+      ],
+      "website": "https://www.swarovski.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Swarovski at Havelock City Mall.",
+      "shopCode": "L01-17/18"
+    },
+    {
+      "name": "Titan",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/9c34c265325044.png",
+      "locations": [
+        "L02-31B"
+      ],
+      "website": "https://www.titan.co.in/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Titan at Havelock City Mall.",
+      "shopCode": "L02-31B"
+    },
+    {
+      "name": "Wimaladharma Brothers",
+      "category": "ACCESSORIES",
+      "logo": "assets/tenant-logos/9e6c1ce01aef72.png",
+      "locations": [
+        "L02-19"
+      ],
+      "website": "https://www.wimaladharmabrothers.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Wimaladharma Brothers at Havelock City Mall.",
+      "shopCode": "L02-19"
+    },
+    {
+      "name": "Bliss.lk",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/6ea6d96b937795.jpg",
+      "locations": [
+        "L03-17"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Bliss.lk at Havelock City Mall.",
+      "shopCode": "L03-17"
+    },
+    {
+      "name": "Expographic Books",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/88b8454d0dc5d3.png",
+      "locations": [
+        "L03-06"
+      ],
+      "website": "https://www.expographic.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Expographic Books at Havelock City Mall.",
+      "shopCode": "L03-06"
+    },
+    {
+      "name": "Fireworks",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/58e0bdd0564325.png",
+      "locations": [
+        "L03-03"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Fireworks at Havelock City Mall.",
+      "shopCode": "L03-03"
+    },
+    {
+      "name": "Flowers By M Ceylon",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/7048e4cb5c561c.jpg",
+      "locations": [
+        "B-12"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Flowers By M Ceylon at Havelock City Mall.",
+      "shopCode": "B-12"
+    },
+    {
+      "name": "Mac Mart",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/7b139f8552c728.jpg",
+      "locations": [
+        "L02-32A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Mac Mart at Havelock City Mall.",
+      "shopCode": "L02-32A"
+    },
+    {
+      "name": "Miniso",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/947e5db3676f36.png",
+      "locations": [
+        "L03-08"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Miniso at Havelock City Mall.",
+      "shopCode": "L03-08"
+    },
+    {
+      "name": "Pilot Pens",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/03a4ec3ee66a92.jpg",
+      "locations": [
+        "L03-21"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Pilot Pens at Havelock City Mall.",
+      "shopCode": "L03-21"
+    },
+    {
+      "name": "The Charm Bar by Evermore",
+      "category": "BOOKS, GIFTS & NOVELTIES",
+      "logo": "assets/tenant-logos/e39e6a7e068605.png",
+      "locations": [
+        "L02-33"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit The Charm Bar by Evermore at Havelock City Mall.",
+      "shopCode": "L02-33"
+    },
+    {
+      "name": "BOC ATM",
+      "category": "CONVENIENCE & SERVICES",
+      "logo": "assets/tenant-logos/9f73fec82392c9.jpg",
+      "locations": [
+        "ST4 ATM2"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit BOC ATM at Havelock City Mall.",
+      "shopCode": "ST4 ATM2"
+    },
+    {
+      "name": "DFCC Bank ATM",
+      "category": "CONVENIENCE & SERVICES",
+      "logo": "assets/tenant-logos/d093c61561ac87.jpg",
+      "locations": [
+        "ST5 ATM5"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit DFCC Bank ATM at Havelock City Mall.",
+      "shopCode": "ST5 ATM5"
+    },
+    {
+      "name": "Abans",
+      "category": "ELECTRONICS & LIFESTYLE",
+      "logo": "assets/tenant-logos/f115c804894910.png",
+      "locations": [
+        "L03-12"
+      ],
+      "website": "https://abansgroup.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Abans at Havelock City Mall.",
+      "shopCode": "L03-12"
+    },
+    {
+      "name": "Istudio",
+      "category": "ELECTRONICS & LIFESTYLE",
+      "logo": "assets/tenant-logos/eb6c8d89d2a3cd.png",
+      "locations": [
+        "L03-09"
+      ],
+      "website": "https://istudio.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Istudio at Havelock City Mall.",
+      "shopCode": "L03-09"
+    },
+    {
+      "name": "Laser Mobile Technology",
+      "category": "ELECTRONICS & LIFESTYLE",
+      "logo": "assets/tenant-logos/5c9763627eaab3.jpg",
+      "locations": [
+        "L03-11"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Laser Mobile Technology at Havelock City Mall.",
+      "shopCode": "L03-11"
+    },
+    {
+      "name": "Signature",
+      "category": "ELECTRONICS & LIFESTYLE",
+      "logo": "assets/tenant-logos/c320f0877dc880.png",
+      "locations": [
+        "L02-04"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Signature at Havelock City Mall.",
+      "shopCode": "L02-04"
+    },
+    {
+      "name": "Singer",
+      "category": "ELECTRONICS & LIFESTYLE",
+      "logo": "assets/tenant-logos/78b0dd83f0dbdd.png",
+      "locations": [
+        "L03-04/05"
+      ],
+      "website": "https://singersl.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Singer at Havelock City Mall.",
+      "shopCode": "L03-04/05"
+    },
+    {
+      "name": "Fitness Factory",
+      "category": "ENTERTAINMENT",
+      "logo": "assets/tenant-logos/7f99e3130454f3.png",
+      "locations": [
+        "B-09"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Fitness Factory at Havelock City Mall.",
+      "shopCode": "B-09"
+    },
+    {
+      "name": "Kids Walk",
+      "category": "ENTERTAINMENT",
+      "logo": "assets/tenant-logos/dcf535c64eb803.jpg",
+      "locations": [
+        "L03-07"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Kids Walk at Havelock City Mall.",
+      "shopCode": "L03-07"
+    },
+    {
+      "name": "Scope Cinemas",
+      "category": "ENTERTAINMENT",
+      "logo": "assets/tenant-logos/2f689b6aaeb4e5.png",
+      "locations": [
+        "L04-01"
+      ],
+      "website": "https://www.scopecinemas.com/",
+      "facebook": "",
+      "instagram": "https://www.instagram.com/scopecinemas/",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Scope Cinemas at Havelock City Mall.",
+      "shopCode": "L04-01"
+    },
+    {
+      "name": "Shooting Arena",
+      "category": "ENTERTAINMENT",
+      "logo": "assets/tenant-logos/35373d4fee8afb.jpg",
+      "locations": [
+        "L03-02"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Shooting Arena at Havelock City Mall.",
+      "shopCode": "L03-02"
+    },
+    {
+      "name": "Toytopia",
+      "category": "ENTERTAINMENT",
+      "logo": "assets/tenant-logos/635469fc04c0ac.jpg",
+      "locations": [
+        "L03-02A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Toytopia at Havelock City Mall.",
+      "shopCode": "L03-02A"
+    },
+    {
+      "name": "AriElle",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/59fb5c69e50e43.jpg",
+      "locations": [
+        "L02-26"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit AriElle at Havelock City Mall.",
+      "shopCode": "L02-26"
+    },
+    {
+      "name": "Baylee",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/0d7f1c72734035.jpg",
+      "locations": [
+        "L02-29"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Baylee at Havelock City Mall.",
+      "shopCode": "L02-29"
+    },
+    {
+      "name": "Carnage",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/4af9d227f8e61d.jpg",
+      "locations": [
+        "L02-07"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Carnage at Havelock City Mall.",
+      "shopCode": "L02-07"
+    },
+    {
+      "name": "Chamathka",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/7534a16cae8946.png",
+      "locations": [
+        "L02-18"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Chamathka at Havelock City Mall.",
+      "shopCode": "L02-18"
+    },
+    {
+      "name": "Chenara Dodge",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/a9067374137e21.jpg",
+      "locations": [
+        "L02-28"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Chenara Dodge at Havelock City Mall.",
+      "shopCode": "L02-28"
+    },
+    {
+      "name": "Cool Planet",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/3d81f195c67ac0.jpg",
+      "locations": [
+        "L01-15",
+        "L02-12"
+      ],
+      "website": "https://www.coolplanet.lk/",
+      "facebook": "https://www.facebook.com/CoolPlanetSriLanka/",
+      "instagram": "https://www.instagram.com/coolplanetsl/",
+      "floor": "Multiple levels",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Cool Planet at Havelock City Mall.",
+      "shopCode": "L01-15, L02-12"
+    },
+    {
+      "name": "Crocodile",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/895fc9e2520416.jpg",
+      "locations": [
+        "L01-30"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Crocodile at Havelock City Mall.",
+      "shopCode": "L01-30"
+    },
+    {
+      "name": "Deedat",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/e13c3bb8222e6c.jpg",
+      "locations": [
+        "L02-22"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Deedat at Havelock City Mall.",
+      "shopCode": "L02-22"
+    },
+    {
+      "name": "Dilly & Carlo",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/ce7da33a908fba.jpg",
+      "locations": [
+        "L02-02"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Dilly & Carlo at Havelock City Mall.",
+      "shopCode": "L02-02"
+    },
+    {
+      "name": "Dilshan Drapers",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/6fe81393f68ffc.png",
+      "locations": [
+        "L02-24/25"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Dilshan Drapers at Havelock City Mall.",
+      "shopCode": "L02-24/25"
+    },
+    {
+      "name": "DSI Premier",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/7f3da52c9529eb.jpg",
+      "locations": [
+        "L02-06"
+      ],
+      "website": "https://www.dsi.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit DSI Premier at Havelock City Mall.",
+      "shopCode": "L02-06"
+    },
+    {
+      "name": "Fabindia",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/f7527550a63df5.jpg",
+      "locations": [
+        "L01-12"
+      ],
+      "website": "https://www.fabindia.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Fabindia at Havelock City Mall.",
+      "shopCode": "L01-12"
+    },
+    {
+      "name": "Fish & Co",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/8405499bcb90d0.jpg",
+      "locations": [
+        "L01-05/06"
+      ],
+      "website": "https://fish-co.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Fish & Co at Havelock City Mall.",
+      "shopCode": "L01-05/06"
+    },
+    {
+      "name": "Hameedia",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/7b4cda94f88983.jpg",
+      "locations": [
+        "L02-01"
+      ],
+      "website": "https://www.hameedia.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Hameedia at Havelock City Mall.",
+      "shopCode": "L02-01"
+    },
+    {
+      "name": "Jockey",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/0729cbcaf6881e.png",
+      "locations": [
+        "L02-10A"
+      ],
+      "website": "https://www.jockey.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Jockey at Havelock City Mall.",
+      "shopCode": "L02-10A"
+    },
+    {
+      "name": "La Crème Ceylon",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/6346a0bed67e43.jpg",
+      "locations": [
+        "L02-30"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit La Crème Ceylon at Havelock City Mall.",
+      "shopCode": "L02-30"
+    },
+    {
+      "name": "LCY",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/b2f3d49641c1ab.jpg",
+      "locations": [
+        "L01-14"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit LCY at Havelock City Mall.",
+      "shopCode": "L01-14"
+    },
+    {
+      "name": "Levi's",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/eb3258cf12b389.jpg",
+      "locations": [
+        "L01-31"
+      ],
+      "website": "https://www.levi.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Levi's at Havelock City Mall.",
+      "shopCode": "L01-31"
+    },
+    {
+      "name": "Midnight Divas",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/94b28fa1746711.jpg",
+      "locations": [
+        "L01-25i"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Midnight Divas at Havelock City Mall.",
+      "shopCode": "L01-25i"
+    },
+    {
+      "name": "Miika",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/92e226f301c3cc.jpg",
+      "locations": [
+        "L03-15"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Miika at Havelock City Mall.",
+      "shopCode": "L03-15"
+    },
+    {
+      "name": "Mimosa",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/8aab23b9e670e2.png",
+      "locations": [
+        "L01-29"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Mimosa at Havelock City Mall.",
+      "shopCode": "L01-29"
+    },
+    {
+      "name": "ODEL",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/566e1494cc74f0.png",
+      "locations": [
+        "L01-16",
+        "L02-13",
+        "L03-13"
+      ],
+      "website": "https://www.odel.lk/",
+      "facebook": "https://www.facebook.com/ODELSriLanka/",
+      "instagram": "https://www.instagram.com/odelsl/",
+      "floor": "Multiple levels",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit ODEL at Havelock City Mall.",
+      "shopCode": "L01-16, L02-13, L03-13"
+    },
+    {
+      "name": "ODEL Sports",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/d57c45efd932f7.jpg",
+      "locations": [
+        "L02-08/09/10"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit ODEL Sports at Havelock City Mall.",
+      "shopCode": "L02-08/09/10"
+    },
+    {
+      "name": "SHOULDERS by Harpo",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/9edac0096ee924.jpg",
+      "locations": [
+        "L01-02"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit SHOULDERS by Harpo at Havelock City Mall.",
+      "shopCode": "L01-02"
+    },
+    {
+      "name": "Skechers",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/aa87f2246c94c9.jpg",
+      "locations": [
+        "L01-09"
+      ],
+      "website": "https://www.skechers.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Skechers at Havelock City Mall.",
+      "shopCode": "L01-09"
+    },
+    {
+      "name": "Spade",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/7612802416c4ba.png",
+      "locations": [
+        "L02-17"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Spade at Havelock City Mall.",
+      "shopCode": "L02-17"
+    },
+    {
+      "name": "Street 82",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/71a15fcb0b5e1e.jpg",
+      "locations": [
+        "L02-05"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Street 82 at Havelock City Mall.",
+      "shopCode": "L02-05"
+    },
+    {
+      "name": "UCB",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/0474cb1c82aca3.jpg",
+      "locations": [
+        "L01-32"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit UCB at Havelock City Mall.",
+      "shopCode": "L01-32"
+    },
+    {
+      "name": "Us Polo, Red Tape",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/b2225645fe5f56.png",
+      "locations": [
+        "L01-12A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Us Polo, Red Tape at Havelock City Mall.",
+      "shopCode": "L01-12A"
+    },
+    {
+      "name": "Waves",
+      "category": "FASHION",
+      "logo": "assets/tenant-logos/efc3cb199c882d.jpg",
+      "locations": [
+        "L02-27"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Waves at Havelock City Mall.",
+      "shopCode": "L02-27"
+    },
+    {
+      "name": "Baskin Robbins",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/92c71d2e4b3525.jpg",
+      "locations": [
+        "L04-14A"
+      ],
+      "website": "https://www.baskinrobbins.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Baskin Robbins at Havelock City Mall.",
+      "shopCode": "L04-14A"
+    },
+    {
+      "name": "Burger King",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/c653ccf9f47039.png",
+      "locations": [
+        "L04-08"
+      ],
+      "website": "https://www.burgerking.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Burger King at Havelock City Mall.",
+      "shopCode": "L04-08"
+    },
+    {
+      "name": "Cargills Food Hall",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/b8b0a4c9ba9996.png",
+      "locations": [
+        "B-01"
+      ],
+      "website": "https://www.cargillsfoodcity.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Cargills Food Hall at Havelock City Mall.",
+      "shopCode": "B-01"
+    },
+    {
+      "name": "Carnival",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/9d535f4170eeda.jpg",
+      "locations": [
+        "L03-20"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Carnival at Havelock City Mall.",
+      "shopCode": "L03-20"
+    },
+    {
+      "name": "Chatime",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/c96e6379a53930.png",
+      "locations": [
+        "L02-31A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Chatime at Havelock City Mall.",
+      "shopCode": "L02-31A"
+    },
+    {
+      "name": "Coffee Connection",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/fb0efbb6fedd94.jpg",
+      "locations": [
+        "L02-31"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Coffee Connection at Havelock City Mall.",
+      "shopCode": "L02-31"
+    },
+    {
+      "name": "Colombo Steak House",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/8ff98c4cdc66d4.jpg",
+      "locations": [
+        "L04-02"
+      ],
+      "website": "https://colombosteakhouse.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Colombo Steak House at Havelock City Mall.",
+      "shopCode": "L04-02"
+    },
+    {
+      "name": "Crepe Runner",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/bd65285ed1310e.png",
+      "locations": [
+        "L02-21C"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Crepe Runner at Havelock City Mall.",
+      "shopCode": "L02-21C"
+    },
+    {
+      "name": "Delifrance",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/7c5f1e88732b7e.jpg",
+      "locations": [
+        "L01-08"
+      ],
+      "website": "https://www.delifrance.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Delifrance at Havelock City Mall.",
+      "shopCode": "L01-08"
+    },
+    {
+      "name": "Dindigul Thalappakatti",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/4a8592aec57c39.png",
+      "locations": [
+        "L04-12"
+      ],
+      "website": "https://thalappakatti.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Dindigul Thalappakatti at Havelock City Mall.",
+      "shopCode": "L04-12"
+    },
+    {
+      "name": "Dragon’s Den",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/7f6b8962ccb261.jpg",
+      "locations": [
+        "L03-19"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Dragon’s Den at Havelock City Mall.",
+      "shopCode": "L03-19"
+    },
+    {
+      "name": "Dunstans",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/ab2671f491a0dd.png",
+      "locations": [
+        "B-08A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Dunstans at Havelock City Mall.",
+      "shopCode": "B-08A"
+    },
+    {
+      "name": "English Cake Company",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/5c4db7e1cd9b96.jpg",
+      "locations": [
+        "B-10B"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit English Cake Company at Havelock City Mall.",
+      "shopCode": "B-10B"
+    },
+    {
+      "name": "Finch Foods",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/8914fa3338ccec.jpg",
+      "locations": [
+        "B-04"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Finch Foods at Havelock City Mall.",
+      "shopCode": "B-04"
+    },
+    {
+      "name": "Food Studio",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/2112b01f6ef209.jpg",
+      "locations": [
+        "L03-18"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 03",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Food Studio at Havelock City Mall.",
+      "shopCode": "L03-18"
+    },
+    {
+      "name": "KFC",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/eda074aa419167.png",
+      "locations": [
+        "L04-07"
+      ],
+      "website": "https://www.kfc.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit KFC at Havelock City Mall.",
+      "shopCode": "L04-07"
+    },
+    {
+      "name": "Klassy Cafe",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/196a9355bafd0d.png",
+      "locations": [
+        "L02-32"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Klassy Cafe at Havelock City Mall.",
+      "shopCode": "L02-32"
+    },
+    {
+      "name": "Kombu Sushi",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/d3cef25fa81a15.jpg",
+      "locations": [
+        "L04-14B"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Kombu Sushi at Havelock City Mall.",
+      "shopCode": "L04-14B"
+    },
+    {
+      "name": "Magic Corn",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/e551e156b96000.png",
+      "locations": [
+        "L04-14"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Magic Corn at Havelock City Mall.",
+      "shopCode": "L04-14"
+    },
+    {
+      "name": "MAIN Sports Bar & Restaurant",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/9b5c17e56d0149.jpg",
+      "locations": [
+        "L04-09"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit MAIN Sports Bar & Restaurant at Havelock City Mall.",
+      "shopCode": "L04-09"
+    },
+    {
+      "name": "Mamas Brownies",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/668e11a61ebcc6.png",
+      "locations": [
+        "L04-13"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Mamas Brownies at Havelock City Mall.",
+      "shopCode": "L04-13"
+    },
+    {
+      "name": "Mega Viticulture",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/dbcde0c7456f50.jpg",
+      "locations": [
+        "L04-04"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Mega Viticulture at Havelock City Mall.",
+      "shopCode": "L04-04"
+    },
+    {
+      "name": "Nuts & Murukku",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/27182cf21fe3a0.jpg",
+      "locations": [
+        "B-10A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Nuts & Murukku at Havelock City Mall.",
+      "shopCode": "B-10A"
+    },
+    {
+      "name": "PappaRich",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/fbd216b7d0bd60.png",
+      "locations": [
+        "L01-04"
+      ],
+      "website": "https://www.papparich.com/",
+      "facebook": "https://www.facebook.com/PappaRichSriLanka/",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit PappaRich at Havelock City Mall.",
+      "shopCode": "L01-04"
+    },
+    {
+      "name": "Pizza Hut",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/91669963e4a6c6.png",
+      "locations": [
+        "L04-06"
+      ],
+      "website": "https://www.pizzahut.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Pizza Hut at Havelock City Mall.",
+      "shopCode": "L04-06"
+    },
+    {
+      "name": "Popeyes",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/f0aaffe1235b93.jpg",
+      "locations": [
+        "L04-11"
+      ],
+      "website": "https://popeyes.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Popeyes at Havelock City Mall.",
+      "shopCode": "L04-11"
+    },
+    {
+      "name": "Rancrisp Cashew",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/297ebff46e18e4.jpg",
+      "locations": [
+        "B-12A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Rancrisp Cashew at Havelock City Mall.",
+      "shopCode": "B-12A"
+    },
+    {
+      "name": "Subway",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/08d5211b23ef71.png",
+      "locations": [
+        "L04-05"
+      ],
+      "website": "https://www.subway.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Subway at Havelock City Mall.",
+      "shopCode": "L04-05"
+    },
+    {
+      "name": "TEA TENT by Lumbini Tea Valley Ceylon",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/e2381afb723509.png",
+      "locations": [
+        "B-10"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit TEA TENT by Lumbini Tea Valley Ceylon at Havelock City Mall.",
+      "shopCode": "B-10"
+    },
+    {
+      "name": "The Layover",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/8a9ed9b6e66f86.jpg",
+      "locations": [
+        "L04-03"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit The Layover at Havelock City Mall.",
+      "shopCode": "L04-03"
+    },
+    {
+      "name": "Twisting Scoops",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/429fd3c7645791.jpg",
+      "locations": [
+        "L04-13A"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 04",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Twisting Scoops at Havelock City Mall.",
+      "shopCode": "L04-13A"
+    },
+    {
+      "name": "Winni Bubble Tea",
+      "category": "FOOD & BEVERAGES",
+      "logo": "assets/tenant-logos/772e9a26ab972f.png",
+      "locations": [
+        "B-10C"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Winni Bubble Tea at Havelock City Mall.",
+      "shopCode": "B-10C"
+    },
+    {
+      "name": "360 Welness",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/3d022ac6887e2b.jpg",
+      "locations": [
+        "L05-04"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 05",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit 360 Welness at Havelock City Mall.",
+      "shopCode": "L05-04"
+    },
+    {
+      "name": "Ancient Nutra",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/25acedab886c89.png",
+      "locations": [
+        "B-05"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Ancient Nutra at Havelock City Mall.",
+      "shopCode": "B-05"
+    },
+    {
+      "name": "BeWAXed",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/0d53b68be70bc7.jpg",
+      "locations": [
+        "L02-20"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit BeWAXed at Havelock City Mall.",
+      "shopCode": "L02-20"
+    },
+    {
+      "name": "EVANA",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/c217eed0903101.jpg",
+      "locations": [
+        "L02-21B"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit EVANA at Havelock City Mall.",
+      "shopCode": "L02-21B"
+    },
+    {
+      "name": "Healthguard",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/581db847b1d575.jpg",
+      "locations": [
+        "B-02/03"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Healthguard at Havelock City Mall.",
+      "shopCode": "B-02/03"
+    },
+    {
+      "name": "Miami Salon",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/5ffa449fe082b0.jpg",
+      "locations": [
+        "L05-02"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 05",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Miami Salon at Havelock City Mall.",
+      "shopCode": "L05-02"
+    },
+    {
+      "name": "Nail Spa",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/50dfd6edf8fbb1.jpg",
+      "locations": [
+        "B-06/07"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Nail Spa at Havelock City Mall.",
+      "shopCode": "B-06/07"
+    },
+    {
+      "name": "NV Cosmetics",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/981ff7d287eba1.png",
+      "locations": [
+        "L02-31C"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit NV Cosmetics at Havelock City Mall.",
+      "shopCode": "L02-31C"
+    },
+    {
+      "name": "Revlon",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/7b62175d6093a6.jpg",
+      "locations": [
+        "L02-21A"
+      ],
+      "website": "https://www.revlon.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Revlon at Havelock City Mall.",
+      "shopCode": "L02-21A"
+    },
+    {
+      "name": "Roots",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/1ccfffa4c53250.jpg",
+      "locations": [
+        "L01-07"
+      ],
+      "website": "https://roots.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Roots at Havelock City Mall.",
+      "shopCode": "L01-07"
+    },
+    {
+      "name": "Spa Ceylon",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/fc411cf7623d11.jpg",
+      "locations": [
+        "L01-20/21/22"
+      ],
+      "website": "https://lk.spaceylon.com/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 01",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Spa Ceylon at Havelock City Mall.",
+      "shopCode": "L01-20/21/22"
+    },
+    {
+      "name": "Viana",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/bd606ab2f86f72.jpg",
+      "locations": [
+        "L02-21"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Viana at Havelock City Mall.",
+      "shopCode": "L02-21"
+    },
+    {
+      "name": "Vision Care",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/03b512ea9e8a90.jpg",
+      "locations": [
+        "L02-15/16"
+      ],
+      "website": "https://visioncare.lk/",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Level 02",
+      "status": "Active",
+      "verified": true,
+      "description": "Visit Vision Care at Havelock City Mall.",
+      "shopCode": "L02-15/16"
+    },
+    {
+      "name": "WellnessFix",
+      "category": "HEALTH, BEAUTY & WELLNESS",
+      "logo": "assets/tenant-logos/8a9aa328d66903.png",
+      "locations": [
+        "B-08"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit WellnessFix at Havelock City Mall.",
+      "shopCode": "B-08"
+    },
+    {
+      "name": "Seylan Bank ATM",
+      "category": "HOMEWARE",
+      "logo": "assets/tenant-logos/c8d611a924a282.jpg",
+      "locations": [
+        "ST4 ATM1"
+      ],
+      "website": "",
+      "facebook": "",
+      "instagram": "",
+      "floor": "Basement",
+      "status": "Active",
+      "verified": false,
+      "description": "Visit Seylan Bank ATM at Havelock City Mall.",
+      "shopCode": "ST4 ATM1"
+    },
+    {
+      "name": "Mall Events",
+      "category": "HAPPENINGS",
+      "logo": "",
+      "locations": [],
+      "website": "",
+      "facebook": "https://www.facebook.com/Havelockcitymall",
+      "instagram": "https://www.instagram.com/havelockcitymall/",
+      "floor": "All levels",
+      "status": "Active",
+      "verified": true,
+      "description": "Seasonal events, exhibitions and live performances at Havelock City Mall.",
+      "shopCode": "Mall-wide"
+    },
+    {
+      "name": "Smiles Privileges",
+      "category": "HAPPENINGS",
+      "logo": "",
+      "locations": [],
+      "website": "",
+      "facebook": "https://www.facebook.com/Havelockcitymall",
+      "instagram": "https://www.instagram.com/havelockcitymall/",
+      "floor": "All levels",
+      "status": "Active",
+      "verified": true,
+      "description": "Havelock City Mall's loyalty programme and member privileges.",
+      "shopCode": "Mall-wide"
+    },
+    {
+      "name": "Mall Promotions",
+      "category": "HAPPENINGS",
+      "logo": "",
+      "locations": [],
+      "website": "",
+      "facebook": "https://www.facebook.com/Havelockcitymall",
+      "instagram": "https://www.instagram.com/havelockcitymall/",
+      "floor": "All levels",
+      "status": "Active",
+      "verified": true,
+      "description": "Current retail promotions, seasonal offers and mall campaigns.",
+      "shopCode": "Mall-wide"
+    }
+  ]
+}

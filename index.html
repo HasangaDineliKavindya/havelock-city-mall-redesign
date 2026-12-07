@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b27">
+  <title>Havelock City Mall | Colombo</title>
+  <meta name="description" content="Shop, dine, watch and celebrate at Havelock City Mall, Colombo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Havelock City Mall home">
+      <img src="assets/hcm-logo.png" alt="Havelock City Mall">
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#discover">Discover</a>
+      <a href="#shopping">Shopping</a>
+      <a href="#dining">Dining</a>
+      <a href="#entertainment">Entertainment</a>
+      <a href="#events">Events</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-link" href="tel:+94112590590" aria-label="Call mall">Call</a>
+      <a class="outline-btn" href="#visit">Plan your visit</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Welcome">
+      <img class="hero-image" src="assets/hcm-mall.jpg" alt="Havelock City Mall interior">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">Colombo · Sri Lanka</p>
+        <h1>More than a mall.<br><em>Your place to feel alive.</em></h1>
+        <p class="hero-copy">Discover fashion, international dining, cinema, family fun and exclusive moments in the heart of Colombo.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#shopping">Explore the mall <span>↗</span></a>
+          <a class="text-btn" href="#visit">Today at HCM <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <div><small>Open today</small><strong>10:00 AM – 10:00 PM</strong></div>
+      </div>
+    </section>
+
+    <section class="discover" id="discover">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explore HCM</p>
+          <h2>Start with what moves you.</h2>
+        </div>
+        <a class="circle-link" href="#shopping" aria-label="Explore shopping">↘</a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card card-large" id="shopping" type="button" data-directory="FASHION">
+          <img src="assets/hcm-fashion.png" alt="Fashion at Havelock City Mall">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>01</span><h3>Shop</h3><p>ODEL · Nike · Levi's · Calvin Klein</p></div>
+          <b>↗</b>
+        </button>
+        <button class="category-card" id="dining" type="button" data-directory="FOOD &amp; BEVERAGES">
+          <img src="assets/hcm-dining-experience.png" alt="Friends enjoying food and drinks at a cafe">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>02</span><h3>Dine</h3><p>Layards Wharf · Cargills · PappaRich</p></div>
+          <b>↗</b>
+        </button>
+        <button class="category-card" id="entertainment" type="button" data-directory="ENTERTAINMENT">
+          <img src="assets/hcm-entertainment.png" alt="Entertainment at Havelock City Mall">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>03</span><h3>Play</h3><p>Scope Cinemas · Jungle Zone · Arcade</p></div>
+          <b>↗</b>
+        </button>
+      </div>
+      <div class="category-browser">
+        <div class="category-browser-heading">
+          <div>
+            <p class="eyebrow">Find your favourites</p>
+            <h2>Browse all categories.</h2>
+          </div>
+          <p>Choose a category to see its shops, floor and unit details.</p>
+        </div>
+        <div class="category-icons" aria-label="Shop categories">
+          <button type="button" data-directory="FASHION"><span aria-hidden="true">👗</span><strong>Fashion</strong></button>
+          <button type="button" data-directory="ELECTRONICS &amp; LIFESTYLE"><span aria-hidden="true">📱</span><strong>Electronics &amp; Lifestyle</strong></button>
+          <button type="button" data-directory="FOOD &amp; BEVERAGES"><span aria-hidden="true">🍽️</span><strong>Food &amp; Beverages</strong></button>
+          <button type="button" data-directory="ENTERTAINMENT"><span aria-hidden="true">🎬</span><strong>Entertainment</strong></button>
+          <button type="button" data-directory="HAPPENINGS"><span aria-hidden="true">🎉</span><strong>Happenings</strong></button>
+          <button type="button" data-directory="ACCESSORIES"><span aria-hidden="true">💍</span><strong>Accessories</strong></button>
+          <button type="button" data-directory="BOOKS, GIFTS &amp; NOVELTIES"><span aria-hidden="true">🎁</span><strong>Books, Gifts &amp; Novelties</strong></button>
+          <button type="button" data-directory="HEALTH, BEAUTY &amp; WELLNESS"><span aria-hidden="true">✨</span><strong>Health, Beauty &amp; Wellness</strong></button>
+          <button type="button" data-directory="HOMEWARE"><span aria-hidden="true">🛋️</span><strong>Homeware</strong></button>
+          <button type="button" data-directory="CONVENIENCE &amp; SERVICES"><span aria-hidden="true">🏧</span><strong>Convenience &amp; Services</strong></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="events">
+      <div class="feature-copy">
+        <p class="eyebrow">What's happening</p>
+        <h2>Make a day of it.</h2>
+        <p>Seasonal celebrations, pop-ups and exclusive offers — there is always something new at Havelock City Mall.</p>
+        <button class="outline-dark" type="button" data-directory="HAPPENINGS">View all events <span>→</span></button>
+      </div>
+      <article class="event-card">
+        <img src="assets/hcm-event-1.png" alt="Havelock City Mall event">
+        <div class="event-meta">
+          <p><span>Featured</span></p>
+          <h3>Discover what's happening at HCM</h3>
+          <div><small>Events · Pop-ups · Promotions</small><button class="event-open" type="button" data-directory="HAPPENINGS" aria-label="Browse mall events">↗</button></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="loyalty">
+      <div class="loyalty-mark">SMILES</div>
+      <div class="loyalty-copy">
+        <p class="eyebrow light">Smiles Privileges</p>
+        <h2>Every visit deserves<br><em>something back.</em></h2>
+      </div>
+      <a class="loyalty-btn" href="#">Join Smiles <span>↗</span></a>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-heading">
+        <p class="eyebrow">Plan your visit</p>
+        <h2>Meet us in Colombo.</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-block">
+          <span>01</span>
+          <h3>Find us</h3>
+          <p>324/10, Havelock Road<br>Colombo 05, Sri Lanka</p>
+          <a href="https://maps.google.com/?q=Havelock+City+Mall+Colombo" target="_blank" rel="noreferrer">Get directions ↗</a>
+        </div>
+        <div class="visit-block">
+          <span>02</span>
+          <h3>Opening hours</h3>
+          <p>Monday – Sunday<br>10:00 AM – 10:00 PM</p>
+          <a href="tel:+94112590590">+94 11 259 0590</a>
+          <p class="contact-special"><small>Events</small> <a href="tel:+94764886616">076 488 6616</a><br><small>Kids events</small> <a href="tel:+94763822826">076 382 2826</a><br><small>Leasing</small> <a href="tel:+94761674274">076 167 4274</a></p>
+        </div>
+        <div class="visit-block newsletter-block">
+          <span>03</span>
+          <h3>Stay in the loop</h3>
+          <form id="newsletter">
+            <label for="email">Email address</label>
+            <div>
+              <input id="email" type="email" placeholder="you@example.com" required>
+              <button type="submit" aria-label="Subscribe">→</button>
+            </div>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><img src="assets/hcm-logo.png" alt="Havelock City Mall"></a>
+    <p>© 2026 Havelock City Mall · mall@havelockcity.lk</p>
+    <div class="socials"><a href="https://www.instagram.com/havelockcitymall/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.facebook.com/Havelockcitymall" target="_blank" rel="noreferrer">Facebook</a><a href="https://www.tiktok.com/@havelock_city_mall" target="_blank" rel="noreferrer">TikTok</a></div>
+  </footer>
+  <div class="directory-overlay" aria-hidden="true" inert>
+    <section class="directory-panel" role="dialog" aria-modal="true" aria-labelledby="directory-title">
+      <header class="directory-header">
+        <div>
+          <p class="eyebrow">Havelock City Mall</p>
+          <h2 id="directory-title">Shop directory</h2>
+        </div>
+        <button class="directory-close" type="button" aria-label="Close directory">×</button>
+      </header>
+      <div class="directory-toolbar">
+        <label for="shop-search">Search shops</label>
+        <input id="shop-search" type="search" placeholder="Search by name">
+        <select id="floor-filter" aria-label="Filter by floor">
+          <option value="All">All floors</option>
+          <option value="Basement">Basement</option>
+          <option value="Multiple levels">Multiple levels</option>
+          <option value="Level 01">Level 01</option>
+          <option value="Level 02">Level 02</option>
+          <option value="Level 03">Level 03</option>
+          <option value="Level 04">Level 04</option>
+          <option value="Level 05">Level 05</option>
+        </select>
+      </div>
+      <div class="directory-tabs" aria-label="Shop categories"></div>
+      <div class="directory-list"></div>
+      <button class="directory-admin-btn" type="button">Manage directory</button>
+    </section>
+  </div>
+  <div class="shop-detail-overlay" aria-hidden="true" inert>
+    <section class="shop-detail-panel" role="dialog" aria-modal="true" aria-labelledby="shop-detail-name">
+      <button class="shop-detail-close" type="button" aria-label="Close shop details">×</button>
+      <div class="shop-detail-hero">
+        <img id="shop-detail-logo" src="assets/hcm-logo.png" alt="">
+      </div>
+      <p class="eyebrow" id="shop-detail-category">Category</p>
+      <h2 id="shop-detail-name">Shop name</h2>
+      <p id="shop-detail-description"></p>
+      <div class="shop-detail-meta">
+        <div><small>Floor</small><strong id="shop-detail-floor">-</strong></div>
+        <div><small>Shop / unit</small><strong id="shop-detail-code">-</strong></div>
+        <div><small>Status</small><strong id="shop-detail-status">Active</strong></div>
+      </div>
+      <div class="shop-detail-links" id="shop-detail-links"></div>
+    </section>
+  </div>
+  <div class="admin-overlay" aria-hidden="true" inert>
+    <section class="admin-panel" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+      <header class="admin-header">
+        <div><p class="eyebrow">Local administrator</p><h2 id="admin-title">Directory management</h2></div>
+        <button class="admin-close" type="button" aria-label="Close administrator">×</button>
+      </header>
+      <form id="admin-form">
+        <label>Shop name<input name="name" required></label>
+        <label>Category<select name="category" required>
+          <option>FASHION</option><option>ELECTRONICS &amp; LIFESTYLE</option><option>FOOD &amp; BEVERAGES</option>
+          <option>ENTERTAINMENT</option><option>HAPPENINGS</option><option>ACCESSORIES</option>
+          <option>BOOKS, GIFTS &amp; NOVELTIES</option><option>HEALTH, BEAUTY &amp; WELLNESS</option>
+          <option>HOMEWARE</option><option>CONVENIENCE &amp; SERVICES</option>
+        </select></label>
+        <label>Floor<input name="floor" placeholder="Level 01"></label>
+        <label>Shop / unit<input name="shopCode" placeholder="L01-01"></label>
+        <label>Status<select name="status"><option>Active</option><option>Temporarily closed</option><option>Permanently closed</option></select></label>
+        <label>Official website<input name="website" type="url" placeholder="https://"></label>
+        <label>Facebook<input name="facebook" type="url" placeholder="https://facebook.com/"></label>
+        <label>Instagram<input name="instagram" type="url" placeholder="https://instagram.com/"></label>
+        <button class="admin-save" type="submit">Save shop</button>
+      </form>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

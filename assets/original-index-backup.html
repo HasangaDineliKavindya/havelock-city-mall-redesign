@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102b27">
+  <title>Havelock City Mall | Colombo</title>
+  <meta name="description" content="Shop, dine, watch and celebrate at Havelock City Mall, Colombo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Havelock City Mall home">
+      <img src="assets/hcm-logo.png" alt="Havelock City Mall">
+    </a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#discover">Discover</a>
+      <a href="#shopping">Shopping</a>
+      <a href="#dining">Dining</a>
+      <a href="#entertainment">Entertainment</a>
+      <a href="#events">Events</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-link" href="tel:+94112590590" aria-label="Call mall">Call</a>
+      <a class="outline-btn" href="#visit">Plan your visit</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Welcome">
+      <img class="hero-image" src="assets/hcm-mall.jpg" alt="Havelock City Mall interior">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">Colombo · Sri Lanka</p>
+        <h1>More than a mall.<br><em>Your place to feel alive.</em></h1>
+        <p class="hero-copy">Discover fashion, international dining, cinema, family fun and exclusive moments in the heart of Colombo.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#shopping">Explore the mall <span>↗</span></a>
+          <a class="text-btn" href="#visit">Today at HCM <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <div><small>Open today</small><strong>10:00 AM – 10:00 PM</strong></div>
+      </div>
+    </section>
+
+    <section class="discover" id="discover">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Explore HCM</p>
+          <h2>Start with what moves you.</h2>
+        </div>
+        <a class="circle-link" href="#shopping" aria-label="Explore shopping">↘</a>
+      </div>
+      <div class="category-grid">
+        <button class="category-card card-large" id="shopping" type="button" data-directory="fashion">
+          <img src="assets/hcm-fashion.png" alt="Fashion at Havelock City Mall">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>01</span><h3>Shop</h3><p>ODEL · Nike · Levi's · Calvin Klein</p></div>
+          <b>↗</b>
+        </button>
+        <button class="category-card" id="dining" type="button" data-directory="dining">
+          <img src="assets/hcm-dining.png" alt="Dining at Havelock City Mall">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>02</span><h3>Dine</h3><p>Layards Wharf · Cargills · PappaRich</p></div>
+          <b>↗</b>
+        </button>
+        <button class="category-card" id="entertainment" type="button" data-directory="entertainment">
+          <img src="assets/hcm-entertainment.png" alt="Entertainment at Havelock City Mall">
+          <div class="card-overlay"></div>
+          <div class="card-content"><span>03</span><h3>Play</h3><p>Scope Cinemas · Jungle Zone · Arcade</p></div>
+          <b>↗</b>
+        </button>
+      </div>
+      <div class="brand-strip" aria-label="Popular mall brands">
+        <span>ODEL</span><span>Nike</span><span>Calvin Klein</span><span>Cargills Food Hall</span><span>Scope Cinemas</span><span>Samsung</span>
+      </div>
+    </section>
+
+    <section class="feature" id="events">
+      <div class="feature-copy">
+        <p class="eyebrow">What's happening</p>
+        <h2>Make a day of it.</h2>
+        <p>Seasonal celebrations, pop-ups and exclusive offers — there is always something new at Havelock City Mall.</p>
+        <a class="outline-dark" href="#">View all events <span>→</span></a>
+      </div>
+      <article class="event-card">
+        <img src="assets/hcm-event-1.png" alt="Havelock City Mall event">
+        <div class="event-meta">
+          <p><span>Featured</span></p>
+          <h3>Discover what's happening at HCM</h3>
+          <div><small>Events · Pop-ups · Promotions</small><a href="https://havelockcitymall.lk/event-and-happenings/" target="_blank" rel="noreferrer" aria-label="View event">↗</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="loyalty">
+      <div class="loyalty-mark">SMILES</div>
+      <div class="loyalty-copy">
+        <p class="eyebrow light">Smiles Privileges</p>
+        <h2>Every visit deserves<br><em>something back.</em></h2>
+      </div>
+      <a class="loyalty-btn" href="#">Join Smiles <span>↗</span></a>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-heading">
+        <p class="eyebrow">Plan your visit</p>
+        <h2>Meet us in Colombo.</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-block">
+          <span>01</span>
+          <h3>Find us</h3>
+          <p>324/10, Havelock Road<br>Colombo 05, Sri Lanka</p>
+          <a href="https://maps.google.com/?q=Havelock+City+Mall+Colombo" target="_blank" rel="noreferrer">Get directions ↗</a>
+        </div>
+        <div class="visit-block">
+          <span>02</span>
+          <h3>Opening hours</h3>
+          <p>Monday – Sunday<br>10:00 AM – 10:00 PM</p>
+          <a href="tel:+94112590590">+94 11 259 0590</a>
+        </div>
+        <div class="visit-block newsletter-block">
+          <span>03</span>
+          <h3>Stay in the loop</h3>
+          <form id="newsletter">
+            <label for="email">Email address</label>
+            <div>
+              <input id="email" type="email" placeholder="you@example.com" required>
+              <button type="submit" aria-label="Subscribe">→</button>
+            </div>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top"><img src="assets/hcm-logo.png" alt="Havelock City Mall"></a>
+    <p>© 2026 Havelock City Mall · mall@havelockcity.lk</p>
+    <div class="socials"><a href="https://www.instagram.com/havelockcitymall/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.facebook.com/Havelockcitymall" target="_blank" rel="noreferrer">Facebook</a><a href="https://www.tiktok.com/@havelock_city_mall" target="_blank" rel="noreferrer">TikTok</a></div>
+  </footer>
+  <div class="directory-overlay" aria-hidden="true" inert>
+    <section class="directory-panel" role="dialog" aria-modal="true" aria-labelledby="directory-title">
+      <header class="directory-header">
+        <div>
+          <p class="eyebrow">Havelock City Mall</p>
+          <h2 id="directory-title">Shop directory</h2>
+        </div>
+        <button class="directory-close" type="button" aria-label="Close directory">×</button>
+      </header>
+      <div class="directory-toolbar">
+        <label for="shop-search">Search shops</label>
+        <input id="shop-search" type="search" placeholder="Search by name">
+      </div>
+      <div class="directory-tabs" aria-label="Shop categories"></div>
+      <div class="directory-list"></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
